@@ -1,78 +1,39 @@
-# LMS
+# EDUC LMS
 
-A learning management platform for independent instructors and their learners.
+**An open-source learning management platform for independent instructors.**
 
-## About
+EDUC LMS is designed to help instructors create and organize educational content, generate professional teaching documents, manage learner groups, share resources, and conduct online assessments.
 
-LMS aims to help independent instructors organize educational resources, manage learner groups, share documents, and create assessments.
+The project aims to bring these activities together in a single platform, simplifying the everyday work of instructors while providing a foundation that can evolve to support different educational contexts.
 
-The initial pilot focuses on independent mathematics teaching, while the platform is designed to support different teaching contexts.
+## Features
 
-## Planned Features
+The platform is being developed around four main capabilities:
 
-- **Learning resources:** Organize and share educational materials.
-- **Learner management:** Organize learners into groups.
-- **Assessments:** Create quizzes and automatically evaluate submissions.
-- **Document generation:** Produce professional, printable educational documents.
-- **Multilingual support:** French-first experience, with Arabic and right-to-left support.
+- **Educational content:** Create, organize, and reuse courses, exercises, examinations, and educational resources.
+- **Document generation:** Produce professional, printable educational documents with support for mathematical notation and scientific formulas.
+- **Classroom management:** Organize learners into groups and share educational resources.
+- **Online assessment:** Create quizzes, collect learner submissions, automatically evaluate supported question types, and review results.
 
-These capabilities are planned and are not yet implemented.
+## Technology
 
-## Project Status
-
-**Early development**
-
-The project is currently in its repository foundation and architecture preparation stage. Application development has not started.
-
-## Repository Structure
-
-```text
-lms/
-|-- apps/
-|   |-- api/
-|   `-- web/
-|-- libs/
-|   `-- assessment-engine/
-|-- docs/
-|   |-- architecture/
-|   |-- engineering/
-|   `-- product/
-|-- .github/
-|-- .editorconfig
-|-- .gitignore
-|-- AGENTS.md
-`-- README.md
-```
-
-## Documentation
-
-| Document | Description |
-|---|---|
-| [Product Brief](docs/product/product-brief.md) | Product vision and requirements |
-| [Project Charter](docs/product/PROJECT_CHARTER.md) | Project objectives and principles |
-| [Architecture](docs/architecture/architecture.md) | Architectural direction |
-| [Technology Stack](docs/engineering/technology-stack.md) | Technology choices |
-| [Project Roadmap](docs/product/roadmap.md) | Planned development stages |
-
-## Technology Stack
-
-| Area | Technology |
+| Component | Technology |
 |---|---|
 | Backend | Java, Spring Boot |
 | Frontend | Angular, TypeScript |
-| Build | Maven |
 | Database | PostgreSQL |
+| Persistence | Spring Data JPA, Hibernate |
 | Database migrations | Flyway |
-| Authentication | Keycloak |
-| Messaging | Apache Kafka |
-| Observability | OpenTelemetry |
-| Containerization | Docker |
-| CI/CD | GitHub Actions |
-| Orchestration | Kubernetes |
-| Infrastructure | Terraform |
+| Build | Maven |
+| Testing | JUnit, Testcontainers |
+| Local development | Docker Compose |
 
-Technology versions and adoption will be determined during implementation.
+## Project Status
+
+EDUC LMS is under active development.
+
+The current work focuses on establishing the backend foundation and development infrastructure. The core educational features are planned but are not yet available.
 
 ## License
 
-An open-source license will be selected before the first public release.
+The project is being prepared for an open-source release. Its license will be defined before the first public release.
